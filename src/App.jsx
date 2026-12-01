@@ -2,7 +2,7 @@
 import SignIn from "./pages/SignIn";
 import SignUp from "./pages/SignUp";
 import ErrorPage from "./pages/error";
-import DashboardPage from "./pages/Dashboard";
+import DashboardPage from "./pages/dashboard";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 function App() {
