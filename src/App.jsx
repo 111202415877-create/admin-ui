@@ -1,8 +1,9 @@
-﻿import SignIn from "./Pages/SignIn";
-import SignUp from "./Pages/SignUp";
-import ErrorPage from "./Pages/error";
+﻿import "./App.css";
+import SignIn from "./pages/SignIn";
+import SignUp from "./pages/SignUp";
+import ErrorPage from "./pages/error";
 import PageDashboard from "./latihan/pages/PageDashboard";
-import BalancePage from "./Pages/Balance";
+import BalancePage from "./pages/Balance";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 function App() {
