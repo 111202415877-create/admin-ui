@@ -3,7 +3,7 @@ import SignIn from "./pages/SignIn";
 import SignUp from "./pages/SignUp";
 import ErrorPage from "./pages/error";
 import PageDashboard from "./latihan/pages/PageDashboard";
-import BalancePage from "./pages/Balance";
+import BalancePage from "./pages/balance";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 function App() {
