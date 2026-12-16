@@ -1,0 +1,12 @@
+### login
+POST https://jwt-auth-eight-neon.vercel.app/login
+Content-Type: application/json
+
+{
+  "email": "111202415877@mhs.dinus.ac.id",
+  "password": "123456"
+}
+
+### logout
+POST https://jwt-auth-eight-neon.vercel.app/logout
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjM0MywibmFtZSI6IlJJTkRJWUFOSSIsImVtYWlsIjoiMTExMjAyNDE1ODc3QG1ocy5kaW51cy5hYy5pZCIsImlhdCI6MTc5NzM4OTkwOCwiZXhwIjoxNzk3NDc2MzA4fQ.hKCbx-VpcsSicBs4vRFS_X_QJFTcJcQQDO2aHTz_oUk

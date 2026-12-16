@@ -5,12 +5,12 @@ import "./index.css";
 import Parent from "./latihan/Parent.jsx";
 import { CounterContextProvider } from "./context/counterContext.jsx";
 import { ThemeContextProvider} from "./context/themeContext.jsx";
-
+import Form from "./latihan/Form.jsx";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <ThemeContextProvider>
-        <App />
+        <Form />
     </ThemeContextProvider>
   </React.StrictMode>,
 );
