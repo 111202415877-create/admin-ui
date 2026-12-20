@@ -5,6 +5,7 @@ import NotificationsIcon from "@mui/icons-material/Notifications";
 import Icon from "../Elements/Icon";
 import { NavLink } from "react-router-dom";
 import { ThemeContext } from "../../context/themeContext";
+import { AuthContext } from "../../context/authContext";
 
 function MainLayout(props) {
   const { children } = props;
@@ -29,6 +30,18 @@ function MainLayout(props) {
     { id: 7, name: "Settings", icon: <Icon.Setting />, link: "/setting" },
   ];
 
+  const { user, logout } = useContext(AuthContext);
+  	  const handleLogout = async () => {
+    try {
+      await logoutService();
+      logout(); 
+    } catch (err) {
+      console.error(err);
+      if (err.status === 401) {
+        logout();
+      }
+    }
+  };
   return (
     <>
       <div className={`flex min-h-screen ${theme.name}`}>
@@ -69,20 +82,20 @@ function MainLayout(props) {
             </div>
           </div>
           <div>
-            <NavLink to="/login">
+            <div onClick= {handleLogout} className="cursor-pointer">
             <div className="flex bg-special-bg3 text-white px-4 py-3 rounded-md">
               <div className="mx-auto sm:mx-0 text-primary">
                 <Icon.Logout />
               </div>
               <div className="ms-3 hidden sm:block">Logout</div>
             </div>
-            </NavLink>
+            </div>
             <div className="border my-10 border-b-special-bg"></div>
             <div className="flex justify-between items-center">
               <div>Avatar</div>
               <div className="hidden sm:block">
-                Username
-                <br />
+              <div> {user.name}</div> 
+              <div> View Profile</div> 
                 View Profile
               </div>
               <div className="hidden sm:block">
